@@ -1,0 +1,9 @@
+Index - December 2026
+
+| Day    | Problem Name                                                                                 | Link to Problem                                                                                                                                               | Notes |
+| ------ | -------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----- |
+| Day 1  | POTD Leetcode 1201. Ugly Number III                                                          | https://leetcode.com/problems/ugly-number-iii/description/?envType=daily-question&envId=2026-12-01                                                            | -     |
+| Day 1  | POTD Geeksforgeeks Undirected Graph Cycle                                                    | https://www.geeksforgeeks.org/problems/detect-cycle-in-an-undirected-graph/1                                                                                  | -     |
+| Day 1  | NC150 Leetcode 287. Find the Duplicate Number                                                | https://leetcode.com/problems/find-the-duplicate-number/description/?envType=problem-list-v2&envId=plakya4j                                                   | -     |
+| Day 1  | NC150 Leetcode 787. Cheapest Flights Within K Stops                                          | https://leetcode.com/problems/cheapest-flights-within-k-stops/description/?envType=problem-list-v2&envId=plakya4j                                             | -     |
+|        |                                                                                              |                                                                                                                                                               | -     |
